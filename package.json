@@ -1,0 +1,39 @@
+{
+  "name": "qalam",
+  "version": "0.1.0",
+  "description": "Creative coding with Nastaliq and Naskh: HarfBuzz shaping, outlines, kashida, Knuth-Plass, the nuqta as a unit, plotter export.",
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "license": "MIT",
+  "author": "Amaan J. Butt",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amaanjbutt/qalam.git"
+  },
+  "homepage": "https://amaanjbutt.pages.dev/work/kashida/",
+  "keywords": [
+    "arabic",
+    "urdu",
+    "nastaliq",
+    "naskh",
+    "kashida",
+    "harfbuzz",
+    "typography",
+    "creative-coding",
+    "pen-plotter"
+  ],
+  "peerDependencies": {
+    "harfbuzzjs": "^1.6.4"
+  },
+  "optionalDependencies": {
+    "clipper2-wasm": "^0.4.0",
+    "skeleton-tracing-js": "^1.0.4"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  },
+  "scripts": {
+    "check": "tsc --noEmit"
+  }
+}
